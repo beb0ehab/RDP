@@ -35,11 +35,7 @@
     "desktop": "projects/sco4m-desktop.webp",
     "desktopSmall": "projects/sco4m-desktop-720.webp",
     "width": 1440,
-    "height": 900,
-    "mobile": "projects/sco4m-mobile.webp",
-    "mobileSmall": "projects/sco4m-mobile-195.webp",
-    "mobileWidth": 390,
-    "mobileHeight": 844
+    "height": 900
   },
   "telegram-members-manager": {
     "desktop": "projects/telegram-members-manager-desktop.webp",
@@ -67,11 +63,7 @@
     "desktop": "projects/wahm-desktop.webp",
     "desktopSmall": "projects/wahm-desktop-720.webp",
     "width": 1440,
-    "height": 900,
-    "mobile": "projects/wahm-mobile.webp",
-    "mobileSmall": "projects/wahm-mobile-195.webp",
-    "mobileWidth": 390,
-    "mobileHeight": 844
+    "height": 900
   },
   "x-marketing-scraper": {
     "desktop": "projects/x-marketing-scraper-desktop.webp",
