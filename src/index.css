@@ -186,6 +186,45 @@
     display: inline-block;
   }
 
+  /* Projects: outlined display numbers, light sweep on hover, entrance after a filter change. */
+  .text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgb(var(--accent));
+  }
+  .sheen::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      115deg,
+      transparent 35%,
+      rgb(255 255 255 / 0.14) 50%,
+      transparent 65%
+    );
+    transform: translateX(-120%);
+    transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .group:hover .sheen::after {
+    transform: translateX(120%);
+  }
+  @keyframes proj-in {
+    from {
+      opacity: 0;
+      transform: translateY(28px) scale(0.98);
+    }
+  }
+  .proj-in {
+    animation: proj-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0ms) backwards;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .proj-in,
+    .sheen::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+
   /* Once GSAP is running it owns scroll reveals, so the CSS fallback steps aside. */
   .gsap-on .reveal {
     opacity: 1 !important;

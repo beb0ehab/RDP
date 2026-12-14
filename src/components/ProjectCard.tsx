@@ -10,21 +10,26 @@ interface Props {
   /** Position in the list, shown as a big "01", "02"… label. */
   index: number;
   onOpen: (project: Project, trigger: HTMLElement) => void;
+  /** Use the scroll-reveal hooks (off for cards mounted after a filter change). */
+  animate?: boolean;
 }
 
 const stretched =
   "after:absolute after:inset-0 after:rounded-md after:content-[''] focus-visible:outline-none focus-visible:after:outline focus-visible:after:outline-2 focus-visible:after:outline-offset-4 focus-visible:after:outline-accent";
 
-export function ProjectCard({ project, index, onOpen }: Props) {
+export function ProjectCard({ project, index, onOpen, animate = true }: Props) {
   const { t, lang } = usePreferences();
   const title = project.title[lang];
   const shot = getScreenshot(project.id);
 
   return (
-    <article className="reveal group relative flex h-full flex-col" data-anim="card">
+    <article
+      className={`group relative flex h-full flex-col ${animate ? 'reveal' : ''}`}
+      data-anim={animate ? 'card' : undefined}
+    >
       <div
         data-tilt
-        className="relative overflow-hidden rounded-md border border-line bg-surface transition-[border-color,box-shadow] duration-300 group-hover:border-accent/70 group-hover:shadow-[0_18px_40px_-18px_rgb(var(--accent)/0.55)]"
+        className="sheen relative overflow-hidden rounded-lg border border-line bg-surface transition-[border-color,box-shadow] duration-300 group-hover:border-accent/70 group-hover:shadow-[0_18px_40px_-18px_rgb(var(--accent)/0.55)]"
       >
         <ProjectMedia
           project={project}
@@ -39,7 +44,7 @@ export function ProjectCard({ project, index, onOpen }: Props) {
         <span
           aria-hidden="true"
           dir="ltr"
-          className="absolute start-4 top-3 font-display text-4xl leading-none text-[#ff4655] drop-shadow"
+          className="absolute start-4 top-3 font-display text-4xl leading-none text-[#ff4655] drop-shadow-[0_2px_6px_rgba(0,0,0,0.6)]"
         >
           {String(index + 1).padStart(2, '0')}
         </span>
@@ -62,8 +67,11 @@ export function ProjectCard({ project, index, onOpen }: Props) {
         )}
       </div>
 
-      <div className="mt-4 flex items-start justify-between gap-3">
+      <div className="mt-5 flex items-start justify-between gap-3">
         <div className="min-w-0">
+          <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.18em] text-muted">
+            {t.projects.categories[project.category]}
+          </p>
           <h3 className="font-display text-2xl leading-tight">
             {project.landing ? (
               <a href={asset(project.landing)} className={stretched}>
@@ -84,6 +92,9 @@ export function ProjectCard({ project, index, onOpen }: Props) {
           </h3>
           <p className="mt-1 text-xs font-bold uppercase tracking-[0.14em] text-accent">
             {project.subtitle[lang]}
+          </p>
+          <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-muted">
+            {project.summary[lang]}
           </p>
           {project.landing && (
             <p

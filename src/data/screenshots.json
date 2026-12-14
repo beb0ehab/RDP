@@ -5,6 +5,16 @@
     "width": 1440,
     "height": 900
   },
+  "falcanco-erp": {
+    "desktop": "projects/falcanco-erp-desktop.webp",
+    "desktopSmall": "projects/falcanco-erp-desktop-720.webp",
+    "width": 1440,
+    "height": 900,
+    "mobile": "projects/falcanco-erp-mobile.webp",
+    "mobileSmall": "projects/falcanco-erp-mobile-195.webp",
+    "mobileWidth": 390,
+    "mobileHeight": 844
+  },
   "fbauto": {
     "desktop": "projects/fbauto-desktop.webp",
     "desktopSmall": "projects/fbauto-desktop-720.webp",
@@ -35,7 +45,11 @@
     "desktop": "projects/sco4m-desktop.webp",
     "desktopSmall": "projects/sco4m-desktop-720.webp",
     "width": 1440,
-    "height": 900
+    "height": 900,
+    "mobile": "projects/sco4m-mobile.webp",
+    "mobileSmall": "projects/sco4m-mobile-195.webp",
+    "mobileWidth": 390,
+    "mobileHeight": 844
   },
   "telegram-members-manager": {
     "desktop": "projects/telegram-members-manager-desktop.webp",
@@ -63,7 +77,11 @@
     "desktop": "projects/wahm-desktop.webp",
     "desktopSmall": "projects/wahm-desktop-720.webp",
     "width": 1440,
-    "height": 900
+    "height": 900,
+    "mobile": "projects/wahm-mobile.webp",
+    "mobileSmall": "projects/wahm-mobile-195.webp",
+    "mobileWidth": 390,
+    "mobileHeight": 844
   },
   "x-marketing-scraper": {
     "desktop": "projects/x-marketing-scraper-desktop.webp",

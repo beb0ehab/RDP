@@ -7,10 +7,14 @@ export type Localized = Record<Lang, string>;
 export type PlaceholderIcon =
   'map' | 'pipeline' | 'building' | 'graph' | 'mic' | 'send' | 'search' | 'target';
 
+export type ProjectCategory = 'systems' | 'web' | 'automation';
+
 export interface Project {
   /** Unique id — also used for screenshot file names (public/projects/<id>-desktop.webp). */
   id: string;
   title: Localized;
+  /** Filter group in the projects section. */
+  category: ProjectCategory;
   /** Short subtitle shown under the title, e.g. "Tour Booking Website". */
   subtitle: Localized;
   /** Optional badge, e.g. "Client project". */

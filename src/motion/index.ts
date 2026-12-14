@@ -8,6 +8,8 @@
  *   data-anim="fade"      simple fade/slide up
  *   data-anim="step"      process steps (slide in from the reading direction)
  *   data-anim="pop"       scale/rotate in
+ *   data-anim="feature"   featured project row: screenshot wipes in, phone rises, text staggers,
+ *                         the big outlined number drifts while scrolling
  *   data-process          process list; its [data-process-line] draws while scrolling
  *   data-parallax="word|portrait|float"
  *   data-count="500"      counts up from 0
@@ -114,8 +116,9 @@ export function initMotion(): () => void {
       gsap.to(obj, {
         v: target,
         duration: 1.8,
-        delay: 0.7,
+        delay: el.closest('#top') ? 0.7 : 0,
         ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 92%', once: true },
         onUpdate: () => {
           el.textContent = String(Math.round(obj.v));
         },
@@ -148,6 +151,41 @@ export function initMotion(): () => void {
           { scale: 1, duration: 1.6, ease: EASE, stagger: 0.12 },
         );
       },
+    });
+
+    // Featured project rows
+    gsap.utils.toArray<HTMLElement>('[data-anim="feature"]').forEach((row, i) => {
+      const media = row.querySelector('[data-feature-media]');
+      const fromStart = (i % 2 === 0) !== rtl; // wipe from the side the screenshot sits on
+      const tl = gsap.timeline({
+        scrollTrigger: { trigger: row, start: 'top 80%', once: true },
+        defaults: { ease: EASE },
+      });
+      tl.fromTo(
+        media,
+        { clipPath: fromStart ? 'inset(0 100% 0 0 round 12px)' : 'inset(0 0 0 100% round 12px)' },
+        { clipPath: 'inset(0 0% 0 0% round 12px)', duration: 1.4, clearProps: 'clipPath' },
+      )
+        .from(row.querySelectorAll('[data-feature-media] img'), { scale: 1.3, duration: 1.8 }, 0)
+        .from(
+          row.querySelectorAll('[data-feature-phone]'),
+          { y: 90, opacity: 0, rotate: fromStart ? 6 : -6, duration: 1.3 },
+          0.45,
+        )
+        .from(
+          row.querySelectorAll('[data-feature-text]'),
+          { y: 40, opacity: 0, duration: 1, stagger: 0.08 },
+          0.2,
+        );
+      gsap.fromTo(
+        row.querySelectorAll('[data-feature-number]'),
+        { yPercent: 25 },
+        {
+          yPercent: -25,
+          ease: 'none',
+          scrollTrigger: { trigger: row, start: 'top bottom', end: 'bottom top', scrub: true },
+        },
+      );
     });
 
     // Simple fades
@@ -209,10 +247,14 @@ export function initMotion(): () => void {
   // Images and fonts change the layout after load; recalc trigger positions.
   const refresh = () => ScrollTrigger.refresh();
   window.addEventListener('load', refresh);
+  // Components that change the page height (e.g. the projects filter) announce it.
+  const onLayout = () => requestAnimationFrame(refresh);
+  window.addEventListener('layoutchange', onLayout);
   document.fonts?.ready.then(refresh);
 
   return () => {
     window.removeEventListener('load', refresh);
+    window.removeEventListener('layoutchange', onLayout);
     cleanups.forEach((fn) => fn());
     ctx.revert();
     if (lenis) {
