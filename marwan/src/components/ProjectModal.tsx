@@ -39,6 +39,8 @@ export function ProjectModal({ project, onClose }: Props) {
     <dialog
       ref={ref}
       aria-labelledby={titleId}
+      // Let the wheel scroll the dialog itself instead of Lenis smooth-scrolling the page.
+      data-lenis-prevent
       onClose={onClose}
       onCancel={onClose}
       onClick={(e) => {
