@@ -97,6 +97,41 @@ export const projects: Project[] = [
     placeholder: { icon: 'building', from: '#f59e0b', to: '#9a3412' },
   },
   {
+    id: 'the-royal-oil',
+    title: { en: 'The Royal Oil', ar: 'The Royal Oil' },
+    subtitle: {
+      en: 'Bilingual WooCommerce Store for a Luxury Perfume Brand',
+      ar: 'متجر WooCommerce بلغتين لبراند عطور فاخرة',
+    },
+    summary: {
+      en: 'A Polish/English online store for alcohol-free roll-on perfumes, built pixel-perfect from a Figma design on WordPress and WooCommerce, with build-your-own scent sets and automatic VAT invoices for business orders.',
+      ar: 'متجر أونلاين بالبولندية والإنجليزية لعطور roll-on خالية من الكحول، منفّذ بدقة من تصميم Figma على WordPress وWooCommerce، مع مجموعات عطور يركّبها العميل بنفسه وفواتير VAT تلقائية لطلبات الشركات.',
+    },
+    details: {
+      en: [
+        'Custom child theme that turns the Figma design into real WooCommerce pages: filtered collection, quick view, quick add-to-bag and an AJAX side bag.',
+        'Polish/English switching without a translation plugin, with translated titles, SEO meta and JSON-LD per language.',
+        'Duets & Triads: ready-made or build-your-own sets at a fixed price, as one order line, with stock taken from each chosen scent.',
+        'Automatic invoices through the inFakt API for orders with a company NIP (NIP validation, background worker with retries).',
+        'Verified-buyer reviews: a review is accepted only if a paid order with that e-mail contains the product.',
+        'Pre-order access behind a Coming Soon page, where any active coupon works as an access code.',
+        'Above the free-shipping threshold every carrier becomes free, so customers still choose a parcel locker or courier from the pick-up point map.',
+      ],
+      ar: [
+        'ثيم فرعي (child theme) مخصّص يحوّل تصميم Figma إلى صفحات WooCommerce حقيقية: كولكشن بفلاتر، وعرض سريع، وإضافة سريعة للسلة، وسلة جانبية بـ AJAX.',
+        'تبديل بين البولندية والإنجليزية بدون إضافة ترجمة، مع عناوين وميتا SEO وJSON-LD مترجمة لكل لغة.',
+        'مجموعات Duets وTriads: جاهزة أو يركّبها العميل بنفسه بسعر ثابت، في سطر واحد بالطلب، ويُخصم المخزون من كل عطر مختار.',
+        'فواتير تلقائية عبر inFakt API للطلبات التي تحمل رقم NIP لشركة (مع التحقق من الرقم، ومعالجة في الخلفية تعيد المحاولة).',
+        'تقييمات من مشترين حقيقيين فقط: يُقبل التقييم إذا وُجد طلب مدفوع بنفس البريد يحتوي على المنتج.',
+        'دخول للطلب المسبق خلف صفحة Coming Soon، وأي كوبون فعّال يعمل ككود دخول.',
+        'فوق حد الشحن المجاني تصبح كل شركات الشحن مجانية، فيختار العميل لوكر أو مندوب من خريطة نقاط الاستلام.',
+      ],
+    },
+    tech: ['WordPress', 'WooCommerce', 'PHP', 'JavaScript', 'inFakt API', 'Rank Math SEO'],
+    url: 'https://theroyaloil.pl',
+    placeholder: { icon: 'target', from: '#a16207', to: '#1c1917' },
+  },
+  {
     id: 'fbauto',
     title: { en: 'FBAUTO', ar: 'FBAUTO' },
     subtitle: {

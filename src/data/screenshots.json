@@ -47,6 +47,16 @@
     "width": 1440,
     "height": 900
   },
+  "the-royal-oil": {
+    "desktop": "projects/the-royal-oil-desktop.webp",
+    "desktopSmall": "projects/the-royal-oil-desktop-720.webp",
+    "width": 1440,
+    "height": 900,
+    "mobile": "projects/the-royal-oil-mobile.webp",
+    "mobileSmall": "projects/the-royal-oil-mobile-195.webp",
+    "mobileWidth": 390,
+    "mobileHeight": 844
+  },
   "volume4t": {
     "desktop": "projects/volume4t-desktop.webp",
     "desktopSmall": "projects/volume4t-desktop-720.webp",
