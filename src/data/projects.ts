@@ -11,6 +11,7 @@ import type { Project } from '../types';
 export const projects: Project[] = [
   {
     id: 'sco4m',
+    category: 'systems',
     title: { en: 'SCO4M', ar: 'SCO4M' },
     subtitle: {
       en: 'Social Media Services Platform (SMM Panel)',
@@ -44,6 +45,7 @@ export const projects: Project[] = [
   },
   {
     id: 'leadora',
+    category: 'systems',
     title: { en: 'LEADORA', ar: 'LEADORA' },
     subtitle: { en: 'CRM for Arabic Sales Teams', ar: 'نظام CRM لفرق المبيعات العربية' },
     summary: {
@@ -72,6 +74,7 @@ export const projects: Project[] = [
   },
   {
     id: 'volume4t',
+    category: 'systems',
     title: { en: 'Volume 4T', ar: 'Volume 4T' },
     subtitle: { en: 'Company Website & CRM', ar: 'موقع شركة ونظام CRM' },
     summary: {
@@ -98,6 +101,7 @@ export const projects: Project[] = [
   },
   {
     id: 'falcanco-erp',
+    category: 'systems',
     title: { en: 'Falcanco ERP', ar: 'Falcanco ERP' },
     subtitle: {
       en: 'Bilingual ERP for a Recruitment Agency',
@@ -135,6 +139,7 @@ export const projects: Project[] = [
   },
   {
     id: 'the-royal-oil',
+    category: 'web',
     title: { en: 'The Royal Oil', ar: 'The Royal Oil' },
     subtitle: {
       en: 'Bilingual WooCommerce Store for a Luxury Perfume Brand',
@@ -170,6 +175,7 @@ export const projects: Project[] = [
   },
   {
     id: 'fbauto',
+    category: 'automation',
     title: { en: 'FBAUTO', ar: 'FBAUTO' },
     subtitle: {
       en: 'Facebook Lead Harvesting Desktop App',
@@ -209,6 +215,7 @@ export const projects: Project[] = [
   },
   {
     id: 'kero-tours',
+    category: 'web',
     title: { en: 'Kero Tours', ar: 'Kero Tours' },
     subtitle: { en: 'Tour Booking Website', ar: 'موقع حجز رحلات سياحية' },
     badge: { en: 'Client project', ar: 'مشروع لعميل' },
@@ -236,6 +243,7 @@ export const projects: Project[] = [
   },
   {
     id: 'wahm',
+    category: 'web',
     title: { en: 'Wahm', ar: 'Wahm' },
     subtitle: {
       en: 'Digital Subscriptions & Services Store',
@@ -266,6 +274,7 @@ export const projects: Project[] = [
   {
     id: 'x-marketing-scraper',
     landing: 'xengine/',
+    category: 'automation',
     title: { en: 'X Engine', ar: 'X Engine' },
     subtitle: {
       en: 'Desktop Dashboard for X Outreach & Scraping',
@@ -298,6 +307,7 @@ export const projects: Project[] = [
   {
     id: 'telegram-members-manager',
     landing: 'telegram/',
+    category: 'automation',
     title: { en: 'Telegram Members Manager', ar: 'Telegram Members Manager' },
     subtitle: {
       en: 'Desktop Tool for Managing Telegram Groups',
@@ -329,6 +339,7 @@ export const projects: Project[] = [
   },
   {
     id: 'autopostinsta',
+    category: 'automation',
     title: { en: 'AutoPostInsta', ar: 'AutoPostInsta' },
     subtitle: {
       en: 'Instagram Reel Publishing Control Panel',
@@ -358,6 +369,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ai-workspace',
+    category: 'automation',
     title: { en: 'AI Workspace', ar: 'AI Workspace' },
     subtitle: {
       en: 'Local-First Knowledge & Agent Desktop App',
@@ -386,6 +398,7 @@ export const projects: Project[] = [
   },
   {
     id: 'arabic-voice',
+    category: 'automation',
     title: { en: 'Arabic Voice Regeneration Tool', ar: 'أداة إعادة توليد الصوت العربي' },
     subtitle: { en: 'Speech → Text → Neural Voice', ar: 'من الكلام إلى النص إلى صوت طبيعي' },
     summary: {
@@ -409,6 +422,7 @@ export const projects: Project[] = [
   },
   {
     id: 'pilotvbot',
+    category: 'automation',
     title: { en: 'PilotVBot', ar: 'PilotVBot' },
     subtitle: { en: 'Telegram Bot', ar: 'بوت تيليجرام' },
     summary: {
@@ -432,6 +446,7 @@ export const projects: Project[] = [
   },
   {
     id: 'github-power-explorer',
+    category: 'automation',
     title: { en: 'GitHub Power Explorer', ar: 'GitHub Power Explorer' },
     subtitle: { en: 'LLM-powered GitHub search', ar: 'بحث في GitHub بالذكاء الاصطناعي' },
     summary: {
@@ -455,6 +470,7 @@ export const projects: Project[] = [
   },
   {
     id: 'buying-intent',
+    category: 'automation',
     title: { en: 'Arabic Buying-Intent Scoring Engine', ar: 'محرّك تقييم نية الشراء بالعربية' },
     subtitle: { en: 'NLP for social posts', ar: 'معالجة لغة طبيعية للمنشورات' },
     summary: {
