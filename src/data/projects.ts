@@ -97,6 +97,43 @@ export const projects: Project[] = [
     placeholder: { icon: 'building', from: '#f59e0b', to: '#9a3412' },
   },
   {
+    id: 'falcanco-erp',
+    title: { en: 'Falcanco ERP', ar: 'Falcanco ERP' },
+    subtitle: {
+      en: 'Bilingual ERP for a Recruitment Agency',
+      ar: 'نظام ERP بلغتين لشركة استقدام عمالة',
+    },
+    badge: { en: 'Client project', ar: 'مشروع لعميل' },
+    summary: {
+      en: 'A web ERP that runs a Philippine recruitment agency end to end: applicants, their document pipeline, costs in three currencies, agent accounts, office expenses, petty cash and monthly reports. It replaced a set of Excel sheets and was built in 14 days.',
+      ar: 'نظام ERP على الويب يدير شركة استقدام فلبينية من البداية للنهاية: المتقدمون ومسار أوراقهم، والتكاليف بثلاث عملات، وحسابات الوكلاء، ومصروفات المكتب، والعهدة اليومية، والتقارير الشهرية. حلّ محل مجموعة ملفات Excel، وتم بناؤه في 14 يومًا.',
+    },
+    details: {
+      en: [
+        'Full ownership: specs written from the client’s voice notes and Excel sheets, a clickable prototype, then the whole system built and deployed in 14 days.',
+        'Procedures created automatically per destination country, each with its own expiry date, on a stage board that puts overdue applicants first.',
+        'Expenses in PHP, USD or EGP, each converted at the rate of its own day, so old records never change when the rate changes.',
+        'Agent (FRO) accounts with running statements, including the two withdrawal cases (RTL and RTW), plus office expenses kept separate with recurring monthly bills.',
+        'Dashboard built around the company’s nine KPIs, monthly reports, Excel exports, and a “needs attention” page with a daily email at 7:00.',
+        'Excel import of the old sheet with a row-by-row preview (new, update or problem) before anything is saved.',
+        'Four roles with per-action permissions and a full audit log; English and Arabic (RTL) per user, and every table turns into cards on a phone.',
+        'Built for shared hosting: Excel writer and nightly backup in pure PHP; about 165 automated tests and about 590 strings translated to Arabic.',
+      ],
+      ar: [
+        'تنفيذ كامل: كتابة المواصفات من الرسائل الصوتية للعميل وملفات Excel، ثم نموذج أولي تفاعلي، ثم بناء النظام كاملًا ونشره خلال 14 يومًا.',
+        'إنشاء الإجراءات تلقائيًا حسب دولة الوجهة، لكل إجراء تاريخ انتهاء، على لوحة مراحل تعرض المتقدمين المتأخرين أولًا.',
+        'مصروفات بالبيزو أو الدولار أو الجنيه، يُحوّل كل منها بسعر يومه، فلا تتغير السجلات القديمة عند تغيّر سعر الصرف.',
+        'حسابات الوكلاء (FRO) بكشف حساب مستمر، مع حالتي الانسحاب (RTL وRTW)، ومصروفات المكتب منفصلة مع فواتير شهرية متكررة.',
+        'لوحة تحكم مبنية على مؤشرات الأداء التسعة للشركة، وتقارير شهرية، وتصدير إلى Excel، وصفحة «تحتاج متابعة» مع بريد يومي الساعة 7:00.',
+        'استيراد ملف Excel القديم مع معاينة لكل صف (جديد أو تحديث أو مشكلة) قبل الحفظ.',
+        'أربعة أدوار بصلاحيات لكل إجراء وسجل تدقيق كامل؛ عربي (RTL) وإنجليزي لكل مستخدم، وكل جدول يتحول إلى بطاقات على الموبايل.',
+        'مبني للاستضافة المشتركة: تصدير Excel ونسخ احتياطي ليلي بـ PHP فقط؛ حوالي 165 اختبارًا آليًا وحوالي 590 نصًا مترجمًا للعربية.',
+      ],
+    },
+    tech: ['Laravel', 'Filament', 'PHP', 'MySQL', 'Livewire', 'Tailwind'],
+    placeholder: { icon: 'pipeline', from: '#0f766e', to: '#0f172a' },
+  },
+  {
     id: 'the-royal-oil',
     title: { en: 'The Royal Oil', ar: 'The Royal Oil' },
     subtitle: {
