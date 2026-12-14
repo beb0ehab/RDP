@@ -17,7 +17,7 @@ import { existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const MOBILE_IDS = new Set(['kero-tours', 'leadora']);
+const MOBILE_IDS = new Set(['kero-tours', 'leadora', 'the-royal-oil']);
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = join(root, 'public', 'projects');
