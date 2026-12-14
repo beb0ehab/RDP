@@ -17,7 +17,9 @@ import { existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const MOBILE_IDS = new Set(['kero-tours', 'leadora', 'the-royal-oil']);
+const MOBILE_IDS = new Set(['kero-tours', 'leadora', 'sco4m', 'wahm', 'the-royal-oil']);
+// Hand-made screenshots (e.g. the live site shows a cookie banner). Skipped unless named explicitly.
+const MANUAL_IDS = new Set(['the-royal-oil']);
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = join(root, 'public', 'projects');
@@ -33,7 +35,9 @@ for (const block of source.split(/\n {2}\{\n/).slice(1)) {
 }
 
 const only = process.argv.slice(2);
-const selected = only.length ? targets.filter((t) => only.includes(t.id)) : targets;
+const selected = only.length
+  ? targets.filter((t) => only.includes(t.id))
+  : targets.filter((t) => !MANUAL_IDS.has(t.id));
 if (!selected.length) {
   console.error('No matching projects with a url found.');
   process.exit(1);
