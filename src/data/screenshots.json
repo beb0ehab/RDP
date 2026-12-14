@@ -5,6 +5,16 @@
     "width": 1440,
     "height": 900
   },
+  "falcanco-erp": {
+    "desktop": "projects/falcanco-erp-desktop.webp",
+    "desktopSmall": "projects/falcanco-erp-desktop-720.webp",
+    "width": 1440,
+    "height": 900,
+    "mobile": "projects/falcanco-erp-mobile.webp",
+    "mobileSmall": "projects/falcanco-erp-mobile-195.webp",
+    "mobileWidth": 390,
+    "mobileHeight": 844
+  },
   "fbauto": {
     "desktop": "projects/fbauto-desktop.webp",
     "desktopSmall": "projects/fbauto-desktop-720.webp",
